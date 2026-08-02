@@ -1,11 +1,11 @@
-# 🌐 Aadarsh Portfolio Website  
+# 🌐 Amiir Portfolio Website  
 
 A clean, modern, and fully responsive **Portfolio Website** built using **React.js, Tailwind CSS, Framer Motion, and Lucide React** — complete with dark/light mode, animations, and smooth page transitions.
 
 ---
 
 ## 🚀 Live Demo  
-🔗 [View Portfolio](https://aadarsh-portfolio-delta.vercel.app)
+🔗 [View Portfolio](https://aAmiir-portfolio-delta.vercel.app)
 
 ---
 
@@ -19,7 +19,7 @@ A clean, modern, and fully responsive **Portfolio Website** built using **React.
 
 ---
 
-## 🌈 Features  
+## Features  
 ✅ Fully responsive design  
 ✅ Smooth animations and transitions  
 ✅ Dark & Light mode support  
